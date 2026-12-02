@@ -66,6 +66,7 @@ function App() {
       </header>
 
       <section id="home" className="hero grid-layout">
+        <div className="liquid-objects" aria-hidden="true"><span className="water-drop drop-large" /><span className="water-drop drop-small" /><span className="water-drop drop-ring" /><span className="water-drop drop-speck" /></div>
         <motion.div className="hero-copy" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .55 }}>
           <div className="eyebrow"><span className="live-dot" /> AVAILABLE FOR SELECT PROJECTS <span className="eyebrow-index">[ 01 — 05 ]</span></div>
           <h1>Making digital<br />feel <span className="outline-word">human.</span></h1>
